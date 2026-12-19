@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef0e6"/>
+      <stop offset="100%" stop-color="#d9decd"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="480" rx="28" fill="url(#g)"/>
+  <circle cx="200" cy="215" r="128" fill="#ffffff" opacity="0.38"/>
+  <g filter="url(#s)">
+  <path d="M148 118 L120 132 L78 182 L114 206 L132 184 L132 332 L268 332 L268 184 L286 206 L322 182 L280 132 L252 118 L228 134 C214 144 186 144 172 134 Z" fill="#5F6B3E" stroke="#3e4627" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M172 122 L200 160 L158 148 Z M228 122 L200 160 L242 148 Z" fill="#6f7d49" stroke="#3e4627" stroke-width="2"/>
+  <line x1="200" y1="160" x2="200" y2="330" stroke="#3e4627" stroke-width="2" opacity="0.5"/>
+  <circle cx="200" cy="192" r="3" fill="#3e4627" opacity="0.6"/>
+  <circle cx="200" cy="228" r="3" fill="#3e4627" opacity="0.6"/>
+  <circle cx="200" cy="264" r="3" fill="#3e4627" opacity="0.6"/>
+  <circle cx="200" cy="300" r="3" fill="#3e4627" opacity="0.6"/>
+</g>
+  <rect x="28" y="392" width="344" height="62" rx="16" fill="#ffffff" opacity="0.72"/>
+  <text x="44" y="419" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" fill="#1f2328">Kemeja Linen Olive</text>
+  <text x="44" y="440" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#57606a">Top · Earth Tone · Regular</text>
+  <circle cx="348" cy="423" r="11" fill="#5F6B3E" stroke="#fff" stroke-width="2.5"/>
+</svg>

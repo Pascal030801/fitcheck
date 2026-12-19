@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8edf4"/>
+      <stop offset="100%" stop-color="#cfd8e6"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="480" rx="28" fill="url(#g)"/>
+  <circle cx="200" cy="215" r="128" fill="#ffffff" opacity="0.38"/>
+  <g filter="url(#s)">
+  <path d="M148 124 L116 140 L84 190 L122 212 L138 190 L138 328 L262 328 L262 190 L278 212 L316 190 L284 140 L252 124 C232 146 168 146 148 124 Z" fill="#1F2E47" stroke="#111a29" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M168 128 L200 158 L232 128" fill="none" stroke="#9aa8bd" stroke-width="3" opacity="0.6"/>
+  <rect x="193" y="152" width="14" height="58" rx="4" fill="#111a29" opacity="0.45"/>
+</g>
+  <rect x="28" y="392" width="344" height="62" rx="16" fill="#ffffff" opacity="0.72"/>
+  <text x="44" y="419" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" fill="#1f2328">Knit Polo Navy</text>
+  <text x="44" y="440" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#57606a">Top · Smart Casual · Regular</text>
+  <circle cx="348" cy="423" r="11" fill="#1F2E47" stroke="#fff" stroke-width="2.5"/>
+</svg>

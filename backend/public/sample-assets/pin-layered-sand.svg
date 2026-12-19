@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f1e8"/>
+      <stop offset="100%" stop-color="#e5dac8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" rx="28" fill="url(#pg)"/>
+  <rect x="28" y="28" width="136" height="30" rx="15" fill="#1f2328" opacity="0.82"/>
+  <text x="44" y="48" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="0.8">PINTEREST PIN</text>
+  <rect x="42" y="84" width="316" height="186" rx="20" fill="#D4C2A3" opacity="0.18"/>
+  <rect x="148" y="102" width="104" height="68" rx="14" fill="#D4C2A3"/>
+  <rect x="148" y="178" width="104" height="72" rx="14" fill="#1F2E47"/>
+  <rect x="148" y="256" width="104" height="18" rx="9" fill="#243652"/>
+  <text x="42" y="282" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#4b5563">PALET WARNA</text>
+  <rect x="42" y="294" width="96" height="68" rx="14" fill="#D4C2A3" stroke="#fff" stroke-width="3"/>
+  <rect x="148" y="294" width="96" height="68" rx="14" fill="#1F2E47" stroke="#fff" stroke-width="3"/>
+  <rect x="254" y="294" width="96" height="68" rx="14" fill="#243652" stroke="#fff" stroke-width="3"/>
+  <text x="42" y="400" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" fill="#1f2328">Sand Overshirt Layer</text>
+  <text x="42" y="424" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#4b5563">Outer Terang + Inner Gelap Tegas</text>
+  <text x="42" y="448" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#b85d3b">LAYERED · JAPANESE CASUAL</text>
+</svg>
